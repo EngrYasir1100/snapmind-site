@@ -19,7 +19,7 @@
 
 <h2>Information the app keeps on your device</h2>
 <ul>
-  <li><strong>Screenshots you import.</strong> When you tap Import (or turn on automatic import), SnapMind asks for permission to read photos and then reads only your phone's Screenshots album; it does not import camera or other photos. You can also pick images yourself with the system photo picker instead, which needs no permission. SnapMind copies each imported screenshot into its private app storage; your original stays in your gallery.</li>
+  <li><strong>Screenshots you import.</strong> When you tap Import (or turn on automatic import), SnapMind asks for permission to read photos and then looks through your photos for screenshots (the Screenshots folder, and images whose file name shows they are screenshots, from up to 90 days back the first time). It does not import camera or other photos, and it does not keep or send information about them. You can also pick images yourself with the system photo picker instead, which needs no permission. SnapMind copies each imported screenshot into its private app storage; your original stays in your gallery.</li>
   <li><strong>Recognised text.</strong> Text in imported images is read on your device by Google ML Kit's on-device text recognition model.</li>
   <li><strong>Your organisation data.</strong> Collections, titles, notes, favorites, actions, due dates, completion status, vault status and your settings are stored in a local database inside the app.</li>
   <li><strong>Reminders.</strong> When you set your first reminder, SnapMind asks for notification permission and schedules your reminders with your phone's notification system. No server is involved.</li>
@@ -42,7 +42,7 @@
 <h2>Permissions</h2>
 <p>SnapMind does not request camera, contacts, microphone or location permissions. It uses:</p>
 <ul>
-  <li>Photos (read images), only after you tap Import or turn on automatic import, to read your Screenshots album. Nothing from your photo library is uploaded.</li>
+  <li>Photos (read images), only after you tap Import or turn on automatic import, to find your screenshots. Nothing from your photo library is uploaded.</li>
   <li>Notifications, once you set a reminder, and permission to reschedule reminders after your phone restarts.</li>
   <li>Fingerprint, face or screen-lock authentication, for the private vault.</li>
   <li>Google Play Billing, for the Remove ads purchase.</li>
