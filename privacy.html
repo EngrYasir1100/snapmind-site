@@ -10,7 +10,7 @@
 <main>
 <a class="brand" href="index.html">snapmind.</a>
 <h1>Privacy Policy</h1>
-<p class="muted">SnapMind (Android, package com.engryasir.snapmind) · Effective 3 December 2026</p>
+<p class="muted">SnapMind (Android, package com.engryasir.snapmind) · Effective 4 December 2026</p>
 
 <div class="card soft"><strong>In short:</strong> SnapMind works without an account. Your screenshots, the text recognised in them, and the titles, notes, actions and dates you add stay on your device. We have no server and never receive them. The free version shows banner ads from Google AdMob; ads never receive your screenshot content. A one-time purchase removes ads.</div>
 
@@ -19,10 +19,10 @@
 
 <h2>Information the app keeps on your device</h2>
 <ul>
-  <li><strong>Images you choose to import.</strong> You pick images with the system photo picker. SnapMind copies each one into its private app storage. It cannot see your other photos, and your original stays in your gallery.</li>
+  <li><strong>Screenshots you import.</strong> When you tap Import (or turn on automatic import), SnapMind asks for permission to read photos and then reads only your phone's Screenshots album; it does not import camera or other photos. You can also pick images yourself with the system photo picker instead, which needs no permission. SnapMind copies each imported screenshot into its private app storage; your original stays in your gallery.</li>
   <li><strong>Recognised text.</strong> Text in imported images is read on your device by Google ML Kit's on-device text recognition model.</li>
   <li><strong>Your organisation data.</strong> Collections, titles, notes, favorites, actions, due dates, completion status, vault status and your settings are stored in a local database inside the app.</li>
-  <li><strong>Reminders.</strong> If you turn reminders on, SnapMind asks for notification permission and schedules reminders for the due dates you set, using your phone's notification system. No server is involved.</li>
+  <li><strong>Reminders.</strong> When you set your first reminder, SnapMind asks for notification permission and schedules your reminders with your phone's notification system. No server is involved.</li>
   <li><strong>Sharing.</strong> When you choose to share screenshots or text, SnapMind passes them to the app you pick in your phone's share menu. That app's own policy then applies.</li>
   <li><strong>Private vault.</strong> Items in the vault are hidden until you unlock it with your phone's fingerprint, face or screen lock. SnapMind never receives biometric data. Vault items are not separately encrypted; they are protected by your device's security.</li>
 </ul>
@@ -40,9 +40,10 @@
 <p>Text recognition runs on your device. According to <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>, ML Kit may send device information, app information and performance metrics to Google for diagnostics and usage analytics, encrypted in transit. It does not receive your images or the recognised text.</p>
 
 <h2>Permissions</h2>
-<p>SnapMind does not request camera, contacts, microphone, location or storage permissions, and it does not access your whole photo library. It uses:</p>
+<p>SnapMind does not request camera, contacts, microphone or location permissions. It uses:</p>
 <ul>
-  <li>Notifications, only if you turn on reminders, and permission to reschedule reminders after your phone restarts.</li>
+  <li>Photos (read images), only after you tap Import or turn on automatic import, to read your Screenshots album. Nothing from your photo library is uploaded.</li>
+  <li>Notifications, once you set a reminder, and permission to reschedule reminders after your phone restarts.</li>
   <li>Fingerprint, face or screen-lock authentication, for the private vault.</li>
   <li>Google Play Billing, for the Remove ads purchase.</li>
   <li>Internet access, network state and advertising ID, used by Google AdMob and Google ML Kit as described above.</li>
